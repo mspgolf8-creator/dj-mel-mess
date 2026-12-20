@@ -37,7 +37,7 @@ if ('IntersectionObserver' in window) {
 // Formulaire : validation seulement (l'envoi sera branché plus tard)
 const form = document.getElementById('form');
 const note = document.getElementById('form-note');
-form.addEventListener('submit', ev => {
+if (form) form.addEventListener('submit', ev => {
   ev.preventDefault();
   let ok = true;
   form.querySelectorAll('[required]').forEach(ch => {

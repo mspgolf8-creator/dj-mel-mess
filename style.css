@@ -100,13 +100,14 @@ section { padding-block: clamp(72px, 10vw, 130px); }
 .nav__links a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 100%; bottom: -4px; height: 2px; background: var(--accent); transition: right .25s ease; }
 .nav__links a:not(.btn):hover::after { right: 0; }
 .nav__cta { padding: 14px 24px; margin-left: 8px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
-.nav__cta { background: var(--blanc); color: var(--accent); border: 1.5px solid var(--accent); }
+.nav__cta { background: var(--blanc); color: var(--accent); border: 0; }
 .nav__cta:hover, .nav__cta:active, .nav__cta:focus-visible { background: var(--accent); color: var(--blanc); }
 .nav__burger { display: none; }
-.nav:not(.est-scrolle) .logo--blanc { display: block; }
-.nav:not(.est-scrolle) .logo--fonce { display: none; }
+.page-accueil .nav:not(.est-scrolle) .logo--blanc { display: block; }
+.page-accueil .nav:not(.est-scrolle) .logo--fonce { display: none; }
+.nav__links a[aria-current="page"]::after { right: 0; }
 @media (min-width: 761px) {
-  .nav:not(.est-scrolle) .nav__links a:not(.btn) { color: var(--blanc); }
+  .page-accueil .nav:not(.est-scrolle) .nav__links a:not(.btn) { color: var(--blanc); }
 }
 
 /* ============ ACCUEIL ============ */
@@ -323,3 +324,18 @@ fieldset legend { margin-bottom: 7px; padding: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ============ PAGES ============ */
+.page-entete { padding-top: clamp(140px, 16vw, 190px); padding-bottom: 0; }
+.page-entete .entete { margin-bottom: 0; }
+.page-entete + section { padding-top: clamp(50px, 6vw, 80px); }
+.apropos--page, .soumission--page { padding-top: clamp(140px, 16vw, 190px); }
+.temoignages--page { padding-top: clamp(50px, 6vw, 80px); }
+.centre { text-align: center; margin-top: clamp(50px, 6vw, 80px); }
+.appel { background: var(--accent-pale); }
+.appel__boite { text-align: center; max-width: 760px; }
+.appel__boite p { font-size: 19px; margin: 18px 0 32px; }
+.coord { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--bordure); }
+.coord p { margin: 6px 0; }
+.coord__kicker { margin-top: 22px !important; }
+a.fleche { text-decoration: none; }

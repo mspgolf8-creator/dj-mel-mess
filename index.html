@@ -16,21 +16,21 @@
 <meta name="theme-color" content="#e0285f">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="page-accueil">
 
 <!-- ============ MENU ============ -->
 <header class="nav" id="nav">
-  <a href="#accueil" class="nav__logo" aria-label="DJ Mel Mess, accueil">
+  <a href="index.html" class="nav__logo" aria-label="DJ Mel Mess, accueil">
     <img class="logo logo--blanc" src="img/logo-blanc.png" alt="DJ Mel Mess" width="900" height="253">
     <img class="logo logo--fonce" src="img/logo-fonce.png" alt="" width="900" height="253">
   </a>
   <nav class="nav__links" id="menu">
-    <a href="#accueil">Accueil</a>
-    <a href="#services">Nos services</a>
-    <a href="#apropos">À propos</a>
-    <a href="#temoignages">Témoignages</a>
-    <a href="#contact">Nous contacter</a>
-    <a href="#soumission" class="btn btn--mauve nav__cta">Soumission</a>
+    <a href="index.html" aria-current="page">Accueil</a>
+    <a href="services.html">Nos services</a>
+    <a href="a-propos.html">À propos</a>
+    <a href="temoignages.html">Témoignages</a>
+    <a href="contact.html">Nous contacter</a>
+    <a href="contact.html#soumission" class="btn btn--mauve nav__cta">Soumission</a>
   </nav>
   <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
     <span></span><span></span>
@@ -49,7 +49,7 @@
     <h1 class="hero__title"><img src="img/logo-blanc.png" alt="DJ Mel Mess" width="900" height="253"></h1>
     <p class="hero__sub">La musique qui <em>rassemble</em>,<br>fait <em>vibrer</em> et laisse de beaux souvenirs.</p>
     <div class="hero__btns">
-      <a href="#soumission" class="btn btn--mauve">Demander une soumission</a>
+      <a href="contact.html#soumission" class="btn btn--mauve">Demander une soumission</a>
       <a href="#mixs" class="btn btn--clair">Écouter mon mix</a>
     </div>
   </div>
@@ -63,7 +63,7 @@
 
 <!-- ============ DEUX UNIVERS ============ -->
 <section class="univers wrap">
-  <a href="#services" class="univers__carte reveal">
+  <a href="services.html" class="univers__carte reveal">
     <img class="univers__img" src="img/evenements.jpg" alt="DJ Mel Mess aux platines pendant une soirée" loading="lazy">
     <div class="univers__txt">
       <p class="kicker">Univers 01</p>
@@ -72,7 +72,7 @@
       <span class="fleche">Voir les services →</span>
     </div>
   </a>
-  <a href="#house" class="univers__carte univers__carte--sombre reveal">
+  <a href="services.html#house" class="univers__carte univers__carte--sombre reveal">
     <img class="univers__img univers__img--house" src="img/house.jpg" alt="DJ Mel Mess qui mixe au coucher du soleil dans un vignoble" loading="lazy">
     <div class="univers__txt">
       <p class="kicker">Univers 02</p>
@@ -81,66 +81,6 @@
       <span class="fleche">Découvrir →</span>
     </div>
   </a>
-</section>
-
-<!-- ============ À PROPOS ============ -->
-<section class="apropos wrap" id="apropos">
-  <div class="apropos__media reveal">
-    <img class="apropos__img" src="img/portrait.jpg" alt="Mélissa, DJ Mel Mess, souriante derrière ses platines" loading="lazy">
-    <div class="badge">
-      <strong>Mont-Orford</strong>
-      <span>Festival de Bière<br>La Grande Coulée</span>
-    </div>
-  </div>
-  <div class="apropos__txt reveal">
-    <p class="kicker">À propos</p>
-    <h2 class="titre">La musique au cœur <em>de tout</em></h2>
-    <p>La musique a toujours été au cœur de l'univers de DJ Mel Mess. Depuis son enfance, elle représente pour elle une façon de rassembler les gens, de créer des émotions et de faire vivre des moments mémorables. C'est cette passion qui l'a naturellement menée vers le DJing, qu'elle pratique depuis quelques années. Avec le temps, cette passion est devenue un véritable projet professionnel qui lui ressemble.</p>
-    <p>DJ open format, elle aime explorer différents styles musicaux et faire voyager à travers les époques, des années 70 à aujourd'hui. Selon le type d'événement et l'ambiance recherchée, elle laisse également place à l'univers de la house, de la deep house, de la jazz house, du nu-disco et de l'afro house. À l'écoute de son public, elle sait s'adapter à l'énergie du moment et sélectionner les morceaux qui feront vibrer les gens sur place.</p>
-    <p>Au fil des dernières années, DJ Mel Mess a eu la chance de se produire dans différents contextes : mariages, soirées privées, événements corporatifs et vignobles. Elle a également eu l'occasion de faire vibrer les sommets du Mont-Orford lors du Festival de Bière La Grande Coulée.</p>
-    <blockquote class="citation">Une approche simple et authentique, avec une touche féminine.</blockquote>
-    <p>Côté animation, sa personnalité de DJ se distingue par une approche simple et authentique, avec une touche féminine. Elle apporte son énergie, son professionnalisme et sa sensibilité à chaque événement. Elle assure les annonces et les moments importants, tout en accordant une place centrale à la musique et à la connexion avec les gens.</p>
-    <p class="fort">Son objectif est de faire de chaque événement un moment unique, où la musique rassemble, fait vibrer et laisse de beaux souvenirs.</p>
-  </div>
-</section>
-
-<!-- ============ SERVICES ============ -->
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="entete reveal">
-      <p class="kicker">Mes services</p>
-      <h2 class="titre">Une ambiance <em>à votre image</em></h2>
-      <p class="entete__intro">Que ce soit pour un mariage, un événement corporatif ou une fête privée, nous vous proposons une expérience musicale adaptée à votre événement. Grâce à notre vaste répertoire musical et à une sélection personnalisée, nous créons une ambiance à votre image et faisons de chaque occasion un moment mémorable.</p>
-    </div>
-
-    <div class="grille">
-      <article class="carte reveal">
-        <h3>Mariages</h3>
-        <p>De la cérémonie au cocktail, jusqu'à la réception et à la soirée dansante, nous vous accompagnons avec une ambiance musicale personnalisée. Chaque moment important est soigneusement accompagné de la musique appropriée afin de rendre votre journée inoubliable.</p>
-      </article>
-      <article class="carte reveal">
-        <h3>Événements corporatifs</h3>
-        <p>Des soirées corporatives aux partys des Fêtes, en passant par les galas, les lancements de produits et les événements de reconnaissance, nous créons une ambiance musicale adaptée à votre entreprise. Que vous souhaitiez une soirée élégante, festive ou remplie d'énergie, nous mettons tout en œuvre pour faire vivre à vos invités un moment mémorable.</p>
-      </article>
-      <article class="carte reveal">
-        <h3>Partys privés et événements familiaux</h3>
-        <p>Anniversaire, bal des finissants, fête de graduation ou soirée privée : nous transformons votre événement en une occasion de célébrer, de danser et de profiter pleinement de chaque instant.</p>
-      </article>
-      <article class="carte carte--mauve reveal" id="house">
-        <h3>Événements extérieurs</h3>
-        <p>Vignobles, cafés, terrasses, restaurants, festivals et événements en plein air : nous adaptons notre sélection musicale au lieu, à la saison et à votre clientèle afin de créer une ambiance qui vous ressemble.</p>
-        <p class="carte__tags">House · Deep house · Jazz house · Nu-disco · Afro house</p>
-      </article>
-      <article class="carte reveal">
-        <h3>Animation</h3>
-        <p>DJ Mel Mess assure les annonces, les présentations et les interventions nécessaires au bon déroulement de votre événement. Qu'il s'agisse de souligner une entrée, de présenter un discours ou d'annoncer un moment spécial, elle veille à ce que chaque intervention se fasse au bon moment.</p>
-      </article>
-      <article class="carte reveal">
-        <h3>Sonorisation et éclairage</h3>
-        <p>Pour assurer le bon déroulement de votre événement, nous fournissons l'équipement de sonorisation et d'éclairage nécessaire, adapté à votre espace et à vos besoins. Nous prenons également en charge l'installation et le démontage du matériel, afin que vous puissiez profiter pleinement de votre événement et de vos invités, l'esprit tranquille.</p>
-      </article>
-    </div>
-  </div>
 </section>
 
 <!-- ============ GALERIE ============ -->
@@ -184,16 +124,15 @@
   </div>
 </section>
 
-<!-- ============ TÉMOIGNAGES ============ -->
-<section class="temoignages wrap" id="temoignages">
+<!-- ============ APERÇU TÉMOIGNAGES ============ -->
+<section class="temoignages wrap">
   <div class="entete entete--centre reveal">
     <p class="kicker">Témoignages</p>
     <h2 class="titre">Ils ont <em>dansé</em></h2>
     <p class="entete__intro">Recommandée à 100 % sur Facebook.</p>
   </div>
   <div class="temoins">
-    <!-- Avis Facebook (transcrits de captures : valider les mots avant la mise en ligne) -->
-<figure class="temoin reveal">
+    <figure class="temoin reveal">
       <p class="etoiles">Recommande DJ Mel Mess</p>
       <blockquote>Elle a su être à l'écoute de ce que j'avais en tête pour une soirée inoubliable lors des 70 ans de ma maman!! Je la recommande fois 1000!!!</blockquote>
       <figcaption><strong>Karine Sabourin</strong> · Anniversaire</figcaption>
@@ -208,73 +147,23 @@
       <blockquote>À 4 jours de préavis, elle nous a dépannés comme DJ et a fait une solide job! Le party de Noël a levé d'aplomb. Merci DJ Mel Mess</blockquote>
       <figcaption><strong>Simon Riendeau</strong> · Party de Noël</figcaption>
     </figure>
-    <figure class="temoin reveal">
-      <p class="etoiles">Recommande DJ Mel Mess</p>
-      <blockquote>Wow! DJ Mel Mess est vraiment fantastique! Elle nous a fait danser toute la soirée en respectant exactement le style musical qu'on lui avait demandé. En plus, elle est ultra sympathique!!!</blockquote>
-      <figcaption><strong>Catherine Choinière</strong> · Soirée</figcaption>
-    </figure>
-    <figure class="temoin temoin--mauve reveal">
-      <p class="etoiles">Recommande DJ Mel Mess</p>
-      <blockquote>Mélissa sait faire vibrer l'auditoire! Elle met une ambiance extraordinaire qui donne envie de faire suspendre le temps! Merci Mélissa pour la présence exceptionnelle!</blockquote>
-      <figcaption><strong>Vignoble Côte des Limousins</strong> · Vignoble</figcaption>
-    </figure>
-    <figure class="temoin reveal">
-      <p class="etoiles">Recommande DJ Mel Mess</p>
-      <blockquote>Belle énergie et interaction avec les danseurs, sait s'adapter pour satisfaire vos demandes d'animation. Je vous la recommande pour votre prochaine soirée réussie!</blockquote>
-      <figcaption><strong>Martin Biron</strong> · Soirée</figcaption>
-    </figure>
   </div>
+  <p class="centre"><a class="fleche" href="temoignages.html">Lire tous les témoignages →</a></p>
 </section>
 
-<!-- ============ SOUMISSION ============ -->
-<section class="soumission" id="soumission">
-  <div class="wrap soumission__grille">
-    <div class="soumission__txt reveal">
-      <p class="kicker">Soumission</p>
-      <h2 class="titre">Parlons de <em>votre</em> événement</h2>
-      <p>Quelques détails et je vous reviens avec une soumission adaptée à votre événement.</p>
-      <ul class="liste">
-        <li>Mariages, corporatif, partys privés</li>
-        <li>Vignobles, cafés, terrasses, festivals</li>
-        <li>Sonorisation, éclairage et animation</li>
-      </ul>
-    </div>
-    <form class="form reveal" id="form" novalidate>
-      <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" required autocomplete="name"></div>
-      <div class="champ"><label for="courriel">Courriel</label><input id="courriel" name="courriel" type="email" required autocomplete="email"></div>
-      <div class="champ"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
-      <div class="champ"><label for="date">Date de l'événement</label><input id="date" name="date" type="date" required></div>
-      <div class="champ"><label for="type">Type d'événement</label>
-        <select id="type" name="type" required>
-          <option value="">Choisir</option>
-          <option>Mariage</option>
-          <option>Événement corporatif</option>
-          <option>Party privé ou familial</option>
-          <option>Événement extérieur (vignoble, café, terrasse, festival)</option>
-          <option>Autre</option>
-        </select>
-      </div>
-      <div class="champ"><label for="lieu">Lieu ou ville</label><input id="lieu" name="lieu"></div>
-      <div class="champ"><label for="invites">Nombre d'invités</label><input id="invites" name="invites" type="number" min="1" inputmode="numeric"></div>
-      <fieldset class="champ champ--plein">
-        <legend>Ambiance recherchée</legend>
-        <div class="choix">
-          <label><input type="radio" name="univers" value="open format" checked><span>Open format</span></label>
-          <label><input type="radio" name="univers" value="house"><span>House</span></label>
-          <label><input type="radio" name="univers" value="les deux"><span>Un mélange</span></label>
-        </div>
-      </fieldset>
-      <div class="champ champ--plein"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Horaire, moments importants, styles que vous aimez..."></textarea></div>
-      <button class="btn btn--mauve champ--plein" type="submit">Envoyer ma demande</button>
-      <p class="form__note champ--plein" id="form-note" role="status"></p>
-    </form>
+<!-- ============ APPEL À L'ACTION ============ -->
+<section class="appel">
+  <div class="wrap appel__boite reveal">
+    <h2 class="titre">Parlons de <em>votre</em> événement</h2>
+    <p>Quelques détails et Mélissa vous revient avec une soumission adaptée.</p>
+    <a href="contact.html#soumission" class="btn btn--mauve">Demander une soumission</a>
   </div>
 </section>
 
 </main>
 
 <!-- ============ CONTACT / PIED ============ -->
-<footer class="pied" id="contact">
+<footer class="pied">
   <div class="wrap pied__grille">
     <div>
       <img class="logo logo--pied" src="img/logo-fonce.png" alt="DJ Mel Mess" width="900" height="253" loading="lazy">
