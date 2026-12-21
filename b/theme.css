@@ -1,0 +1,22 @@
+/* Version B · Mauve signature */
+:root {
+  --accent: #6b3fa0; --accent-fonce: #3f2266; --accent-pale: #f1ebf8; --lilas: #c9aee8;
+  --accent2: #e3a7c8; --chrome: #efe9f6; --encre: #22172e; --nuit: #22172e;
+  --texte: #3b3345; --gris: #7a7186; --fond: #fbf9fd; --bordure: #e8e0f0;
+  --sur-accent: #f6f0fc;
+  --display: "Josefin Sans", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --r: 0px;
+}
+h1, h2, h3 { text-transform: uppercase; letter-spacing: .04em; font-weight: 600; line-height: 1.08; }
+.titre { font-size: clamp(32px, 4.4vw, 56px); }
+.titre em, .mauve { color: var(--accent); }
+
+.hero__voile { background: linear-gradient(180deg, rgba(34,23,46,.5) 0%, rgba(63,34,102,.15) 40%, rgba(34,23,46,.8) 100%); }
+.hero__sub em { color: var(--lilas); }
+.btn { letter-spacing: .1em; text-transform: uppercase; font-size: 14px; }
+.services, .appel { background: var(--accent-pale); }
+.pied { background: var(--accent-pale); }
+.temoin--mauve { background: var(--accent); }
+.carte--mauve { background: var(--accent); }
+.carte, .temoin { border-top: 3px solid var(--lilas); }
+.carte--mauve, .temoin--mauve { border-top-color: var(--accent2); }

@@ -339,3 +339,13 @@ fieldset legend { margin-bottom: 7px; padding: 0; }
 .coord p { margin: 6px 0; }
 .coord__kicker { margin-top: 22px !important; }
 a.fleche { text-decoration: none; }
+
+/* APERÇU : sélecteur de version, à retirer à la mise en ligne */
+.versions { position: fixed; left: 14px; bottom: 14px; z-index: 80; display: flex; align-items: center; gap: 4px;
+  background: var(--blanc); border: 1px solid var(--bordure); border-radius: 4px; padding: 5px 6px 5px 12px;
+  font: 600 11px/1 var(--corps); letter-spacing: .12em; text-transform: uppercase; color: var(--gris);
+  box-shadow: 0 6px 20px rgba(0,0,0,.08); }
+.versions span { margin-right: 6px; }
+.versions a { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 3px; text-decoration: none; color: var(--encre); letter-spacing: 0; font-size: 13px; }
+.versions a:hover { background: var(--accent-pale); }
+.versions a.actif { background: var(--accent); color: var(--blanc); }

@@ -1,0 +1,20 @@
+/* Version C · Golden hour */
+:root {
+  --accent: #c8553d; --accent-fonce: #8e3522; --accent-pale: #f8ebe1; --lilas: #f2b49b;
+  --accent2: #d9a05b; --chrome: #f3e6d6; --encre: #3a241c; --nuit: #3a241c;
+  --texte: #4a3a33; --gris: #8a766c; --fond: #fdf8f3; --bordure: #eedfd2;
+  --sur-accent: #fdf1ea;
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --r: 2px;
+}
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.01em; line-height: 1.02; }
+.titre { font-size: clamp(42px, 6vw, 76px); }
+.titre em, .mauve { font-style: italic; color: var(--accent); }
+h3 { font-size: 1.35em; }
+.hero__voile { background: linear-gradient(180deg, rgba(58,36,28,.4) 0%, rgba(200,85,61,.12) 45%, rgba(58,36,28,.78) 100%); }
+.hero__sub em { color: var(--lilas); font-style: italic; }
+.services, .appel { background: linear-gradient(170deg, var(--accent-pale), var(--fond) 80%); }
+.pied { background: var(--chrome); }
+.temoin--mauve, .carte--mauve { background: linear-gradient(150deg, var(--accent), var(--accent2)); }
+.galerie img { border-radius: 200px 200px var(--r) var(--r); }
+.apropos__img { border-radius: 260px 260px var(--r) var(--r); }
