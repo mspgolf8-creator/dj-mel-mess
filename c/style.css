@@ -59,13 +59,22 @@ body.menu-ouvert .nav__burger span:nth-child(1) { transform: translateY(3.75px) 
 body.menu-ouvert .nav__burger span:nth-child(2) { width: 28px; transform: translateY(-3.75px) rotate(-45deg); }
 
 /* Accueil */
-.hero { padding-top: clamp(130px, 14vw, 170px); text-align: center; }
-.hero h1 { font-size: clamp(40px, 5.6vw, 82px); max-width: 1100px; margin: 0 auto; }
-.triptyque { display: grid; grid-template-columns: .72fr 1.35fr .72fr; gap: clamp(12px, 2.5vw, 34px); align-items: end; max-width: 1100px; margin: clamp(40px, 5vw, 70px) auto; }
-.arche--cote { width: 100%; aspect-ratio: 3 / 4.2; }
-.arche--centre { overflow: hidden; aspect-ratio: 3 / 3.9; }
-.arche--centre img { width: 100%; height: 100%; object-fit: cover; }
-.hero__btns { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 30px; }
+/* Ouverture inspirée de valeriejalbert.com : grande photo sous le menu, mot manuscrit, titre élégant, faits en chiffres */
+.hero { position: relative; display: flex; align-items: center; min-height: min(100svh, 900px); padding-block: 130px 90px; overflow: hidden; background: var(--mauve-fonce); }
+.hero__photo { position: absolute; left: 0; top: 0; width: 114%; max-width: none; height: 100%; object-fit: cover; object-position: 50% 27%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(61,33,96,.86), rgba(61,33,96,.45) 42%, rgba(61,33,96,0) 68%); }
+.hero__txt { position: relative; z-index: 1; color: #fff; }
+.hero__script { margin: 0 0 -4px; font: 400 clamp(52px, 5.4vw, 84px)/1 "Mrs Saint Delafield", cursive; }
+.hero h1 { font-size: clamp(42px, 5vw, 80px); color: #fff; text-transform: uppercase; letter-spacing: .01em; }
+.hero__sub { margin: 20px 0 32px; font-size: 20px; }
+.hero__btns { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px; }
+.hero .btn { background: #fff; color: var(--mauve); }
+.hero .btn:hover { background: var(--lilas); }
+.hero .lien { color: #fff; border-color: #fff; }
+
+.faits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 1100px; margin: 0 auto; padding-block: clamp(50px, 6vw, 80px) 0; text-align: center; }
+.faits p { margin: 0; font-size: 16px; line-height: 1.4; }
+.faits strong { display: block; font: 500 clamp(44px, 6vw, 84px)/1 var(--titre); font-variant-numeric: lining-nums; color: var(--mauve); margin-bottom: 8px; }
 
 .zigzag { display: grid; gap: clamp(70px, 9vw, 130px); }
 .zz { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(30px, 7vw, 110px); align-items: center; max-width: 1100px; margin: 0 auto; width: 100%; }
@@ -164,8 +173,11 @@ body.menu-ouvert .nav__burger span:nth-child(2) { width: 28px; transform: transl
   .nav__burger { width: auto; grid-template-columns: 26px; }
   .nav__burger em { display: none; }
   .nav__cta { padding: 10px 14px; font-size: 10px; letter-spacing: .12em; }
-  .triptyque { grid-template-columns: 1fr; }
-  .arche--cote { display: none; }
-  .arche--centre { width: 100%; margin: 0 auto; }
+  .hero { align-items: flex-end; min-height: 100svh; }
+  .hero__photo { width: 100%; object-position: 62% 50%; }
+  .hero::after { background: linear-gradient(0deg, rgba(61,33,96,.94), rgba(61,33,96,.6) 38%, rgba(61,33,96,0) 62%); }
+  .hero__sub { margin: 12px 0 22px; font-size: 18px; }
+  .faits { gap: 12px; }
+  .faits p { font-size: 13px; }
   .form { grid-template-columns: 1fr; border-radius: 140px 140px 6px 6px; }
 }
