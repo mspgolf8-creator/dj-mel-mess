@@ -21,19 +21,6 @@ burger.addEventListener('click', () => {
 });
 menu.querySelectorAll('a').forEach(a => a.addEventListener('click', fermerMenu));
 
-// Apparition au défilement
-const elements = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window) {
-  const obs = new IntersectionObserver(entrees => {
-    entrees.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
-    });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  elements.forEach(el => obs.observe(el));
-} else {
-  elements.forEach(el => el.classList.add('visible'));
-}
-
 // Formulaire : validation seulement (l'envoi sera branché plus tard)
 const form = document.getElementById('form');
 const note = document.getElementById('form-note');

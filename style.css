@@ -197,13 +197,13 @@ section { padding-block: clamp(72px, 10vw, 130px); }
   }
 .mixs { display: grid; gap: 16px; }
 .mix {
-  display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 26px; align-items: center;
+  display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 26px; align-items: center;
   background: var(--fond); border: 1px solid var(--bordure);
   border-radius: var(--r); padding: 18px;
   transition: background .3s ease;
 }
 .mix:hover { background: var(--accent-pale); }
-.mix__pochette { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px; }
+.mix__pochette { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
 .mix__audio { width: 100%; margin-top: 6px; }
 .mix h3 { font-size: 24px; }
 .mix p { margin: 4px 0 12px; font-size: 15px; }
@@ -211,9 +211,8 @@ section { padding-block: clamp(72px, 10vw, 130px); }
 /* ============ TÉMOIGNAGES ============ */
 .temoins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
 .temoin { margin: 0; background: var(--blanc); border-radius: var(--r); padding: 34px 30px; box-shadow: 0 30px 60px -45px color-mix(in srgb, var(--accent-fonce) 40%, transparent); }
-.temoin:nth-child(3n+2) { transform: translateY(30px); }
 .temoin--mauve { background: var(--accent); color: var(--sur-accent); }
-.temoin--mauve figcaption strong { color: var(--blanc); }
+.temoin.temoin--mauve figcaption strong { color: var(--blanc); }
 .etoiles { color: var(--accent); font: 600 11px/1 var(--corps); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 18px; }
 .temoin--mauve .etoiles { color: var(--blanc); }
 .temoin blockquote { margin: 0 0 22px; font: 500 22px/1.35 var(--display); letter-spacing: -0.01em; }
@@ -263,14 +262,16 @@ fieldset legend { margin-bottom: 7px; padding: 0; }
 .pied .pied__bas { margin: 60px auto 0; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--accent) 18%, transparent); font-size: 13px; color: var(--gris); }
 
 /* ============ APPARITION ============ */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
-.reveal.visible { opacity: 1; transform: none; }
-.temoin.reveal.visible:nth-child(3n+2) { transform: translateY(30px); }
+/* Entrée de l'accueil au chargement, une seule fois. Rien ne se cache au défilement. */
+@keyframes entre { from { opacity: 0; transform: translateY(14px); } }
+.hero .reveal { animation: entre .8s ease both; }
+.hero .reveal + .reveal { animation-delay: .12s; }
+@media (prefers-reduced-motion: reduce) { .hero .reveal { animation: none; } }
 
 /* ============ TABLETTE ============ */
 @media (max-width: 980px) {
   .grille, .temoins { grid-template-columns: 1fr 1fr; }
-  .temoin:nth-child(3n+2), .temoin.reveal.visible:nth-child(3n+2) { transform: none; }
+  .temoin:nth-child(3n+2) { transform: none; }
   .galerie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .apropos { grid-template-columns: 1fr; }
   .apropos__media { position: relative; top: 0; max-width: 460px; }
@@ -320,7 +321,6 @@ fieldset legend { margin-bottom: 7px; padding: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
 }
 
 /* ============ PAGES ============ */
