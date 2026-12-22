@@ -1,8 +1,8 @@
 /* DJ Mel Mess · Version B · Mauve signature
    Affiche de club : Bebas Neue pour les titres, Manrope pour le texte. */
 :root {
-  --mauve: #6b3fa0;
-  --mauve-fonce: #3f2266;
+  --mauve: #5c3689;
+  --mauve-fonce: #3d2160;
   --lilas: #efe8f8;
   --lilas-2: #d9c8ef;
   --rose: #e7a3c9;
@@ -14,7 +14,14 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; overflow-x: clip; }
-body { margin: 0; background: var(--fond); color: var(--texte); font: 400 17px/1.7 var(--corps); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+/* Fond blanc à reflets mauves, fixe derrière toute la page */
+html { background: #fff; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(60% 50% at 88% 12%, rgba(150,105,205,.26), transparent 70%),
+    radial-gradient(55% 55% at 5% 85%, rgba(150,105,205,.20), transparent 70%),
+    linear-gradient(115deg, transparent 30%, rgba(185,150,225,.14) 45%, transparent 60%); }
+body { margin: 0; color: var(--texte); font: 400 17px/1.7 var(--corps); -webkit-font-smoothing: antialiased; overflow-x: clip; }
 img, video { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--titre); font-weight: 400; color: var(--encre); margin: 0; line-height: .95; letter-spacing: .01em; text-transform: uppercase; }
@@ -41,14 +48,14 @@ section { padding: clamp(70px, 9vw, 120px) clamp(16px, 5vw, 70px); }
 .nav__burger { display: none; }
 
 /* Accueil */
-.hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(30px, 5vw, 80px); align-items: center; min-height: 100svh; padding-top: 120px; background: linear-gradient(90deg, #fff 55%, var(--lilas) 55%); }
-.hero h1 { font-size: clamp(64px, 10vw, 150px); color: var(--encre); }
+.hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(30px, 5vw, 80px); align-items: center; min-height: 100svh; padding-top: 120px; }
+.hero h1 { font-size: clamp(64px, 8.4vw, 140px); color: var(--encre); }
 .hero h1 span { color: var(--mauve); }
 .hero__sub { font-size: clamp(18px, 1.6vw, 21px); max-width: 520px; margin: 26px 0 36px; }
 .hero__btns { display: flex; flex-wrap: wrap; gap: 12px; }
-.hero__cadre { position: relative; justify-self: center; width: min(380px, 100%); }
+.hero__cadre { position: relative; justify-self: center; width: min(520px, 100%); }
 .hero__cadre::before { content: ""; position: absolute; inset: 22px -22px -22px 22px; border: 2px solid var(--mauve); }
-.hero__cadre video { position: relative; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+.hero__cadre img { position: relative; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 
 .univers { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding: 0; }
 .univers__bloc { position: relative; display: block; text-decoration: none; overflow: hidden; aspect-ratio: 4 / 3.4; }
@@ -62,7 +69,7 @@ section { padding: clamp(70px, 9vw, 120px) clamp(16px, 5vw, 70px); }
 .defile::-webkit-scrollbar { display: none; }
 .defile img { flex: 0 0 auto; width: clamp(230px, 26vw, 340px); height: auto; aspect-ratio: 3 / 4; object-fit: cover; scroll-snap-align: start; }
 
-.ecoute { display: grid; grid-template-columns: .7fr 1.3fr; gap: clamp(30px, 6vw, 90px); align-items: center; background: var(--lilas); }
+.ecoute { display: grid; grid-template-columns: .7fr 1.3fr; gap: clamp(30px, 6vw, 90px); align-items: center; background: color-mix(in srgb, var(--lilas) 55%, transparent); }
 .ecoute__video video { width: min(360px, 100%); aspect-ratio: 9 / 16; object-fit: cover; background: var(--encre); margin-inline: auto; }
 .ecoute h2 { font-size: clamp(52px, 7vw, 100px); }
 .ecoute h2 span { color: var(--mauve); }
@@ -85,7 +92,7 @@ section { padding: clamp(70px, 9vw, 120px) clamp(16px, 5vw, 70px); }
 .appel h2 { color: #fff; font-size: clamp(52px, 8vw, 120px); margin-bottom: 34px; }
 
 /* Pages intérieures */
-.bandeau { padding-top: clamp(150px, 16vw, 200px); background: var(--lilas); }
+.bandeau { padding-top: clamp(150px, 16vw, 200px); }
 .bandeau h1 { font-size: clamp(70px, 12vw, 180px); color: var(--mauve); }
 .bandeau p { max-width: 760px; font-size: 19px; margin: 18px 0 0; }
 
@@ -166,8 +173,8 @@ section { padding: clamp(70px, 9vw, 120px) clamp(16px, 5vw, 70px); }
   body.menu-ouvert .nav__burger span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   body.menu-ouvert .nav__burger span:nth-child(2) { opacity: 0; }
   body.menu-ouvert .nav__burger span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-  .hero { grid-template-columns: 1fr; background: linear-gradient(180deg, #fff 62%, var(--lilas) 62%); padding-top: 110px; }
-  .hero__cadre { width: min(300px, 80%); margin-bottom: 30px; }
+  .hero { grid-template-columns: 1fr; padding-top: 110px; }
+  .hero__cadre { order: -1; width: calc(100% - 22px); justify-self: start; margin-bottom: 22px; }
   .univers, .ecoute, .bio, .temoins, .contact { grid-template-columns: 1fr; }
   .rang { grid-template-columns: 1fr; gap: 12px; }
   .contact { min-height: 0; }
